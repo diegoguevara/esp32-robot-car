@@ -162,6 +162,10 @@ cómo está hecho por dentro, puedes mirar el código fuente aquí:
 
 👉 **[Ver el código `robot.ino` en GitHub](https://github.com/diegoguevara/esp32-robot-car/blob/main/robot.ino)**
 
+O escribe esta dirección en el navegador:
+
+https://github.com/diegoguevara/esp32-robot-car/blob/main/robot.ino
+
 ---
 
 ✨ **¡Felicitaciones!** Ahora sabes cómo está armado tu carro robot, qué hace cada pieza
