@@ -155,5 +155,14 @@ Cómo conectarte (pide ayuda a un adulto la primera vez):
 
 ---
 
+## 💻 ¿Quieres ver el código?
+
+El **cerebro (ESP32)** funciona gracias a un programa. Si tienes curiosidad de ver
+cómo está hecho por dentro, puedes mirar el código fuente aquí:
+
+👉 **[Ver el código `robot.ino` en GitHub](https://github.com/diegoguevara/esp32-robot-car/blob/main/robot.ino)**
+
+---
+
 ✨ **¡Felicitaciones!** Ahora sabes cómo está armado tu carro robot, qué hace cada pieza
 y cómo lo manejas desde el celular. 🚗💨
