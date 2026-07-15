@@ -4,6 +4,8 @@ Este es un carrito que se maneja **desde el celular**, sin cables, como un carro
 control remoto. En esta guía te explico **qué tiene por dentro**, **dónde va cada
 cable** y **cómo funciona**. ¡Vamos!
 
+> 📥 **[Descargar la guía en PDF (lista para imprimir)](Mi-Carro-Robot-Bluetooth.pdf)**
+
 ![Mi carro robot terminado](imagenes/carro-completo.jpg)
 
 ---
