@@ -134,12 +134,49 @@ https://play.google.com/store/apps/details?id=com.giristudio.hc05.bluetooth.ardu
 
 ![Código QR para descargar la app](imagenes/qr-app.png)
 
-Cómo conectarte (pide ayuda a un adulto la primera vez):
+**Cómo conectarlo y manejarlo** (pide ayuda a un adulto la primera vez). Son dos
+partes: primero **emparejar** y luego **conectar la app**.
 
-1. Prende el carro (las pilas de los motores y la batería del cerebro).
-2. En el celular, ve a **Ajustes → Bluetooth** y **empareja con `RobotCar`**.
-3. Abre la app, toca el botón de conectar y elige **`RobotCar`**.
-4. ¡Aprieta las flechas y a jugar! 🎉
+### Parte A: Empareja el celular con el robot (una sola vez)
+
+**1.** **Prende el carro** (las pilas de los motores y la batería del cerebro).
+
+**2.** En el celular entra a **Ajustes → Bluetooth → Emparejar dispositivo nuevo**
+(*Pair new device*). Espera unos segundos y aparecerá **`RobotCar`** en la lista.
+¡Tócalo!
+
+<img src="imagenes/conexion-1-emparejar.jpg" class="screen-tall" width="240" alt="Lista de Bluetooth del celular mostrando el dispositivo RobotCar">
+
+**3.** Sale una ventanita que dice **"Pair with RobotCar?"** (¿Emparejar con RobotCar?).
+Toca **Pair** (Emparejar).
+
+<img src="imagenes/conexion-2-confirmar.jpg" class="screen-tall" width="240" alt="Ventana para confirmar el emparejamiento con RobotCar">
+
+> ✅ ¡Listo! El celular y el robot ya se conocen. Esto **solo se hace una vez**.
+
+### Parte B: Conecta la app y maneja el carro
+
+**4.** Abre la app **Arduino Bluetooth Control** (el iconito azul).
+
+<img src="imagenes/conexion-3-abrir-app.jpg" class="screen-wide" width="420" alt="Icono de la app Arduino Bluetooth Control en la pantalla del celular">
+
+**5.** Toca el **ícono de conexión** (arriba a la derecha). Abajo aparecerá **`RobotCar`**
+en **Paired Devices** (dispositivos emparejados). **Tócalo** para conectar la app con el
+robot. El ícono de arriba se pondrá **verde** ✅.
+
+<img src="imagenes/conexion-4-conectar-app.jpg" class="screen-tall" width="240" alt="Lista de la app mostrando RobotCar para conectarse">
+
+**6.** Toca el botón **"Car Controller"** (el carrito verde) para abrir el control.
+
+<img src="imagenes/conexion-5-car-controller.jpg" class="screen-tall" width="240" alt="Menu de la app con la opcion Car Controller senalada con una flecha">
+
+**7.** ¡Aparece el **control con flechas**! Úsalo para mover el carro: **arriba** (adelante),
+**abajo** (atrás), **izquierda** y **derecha**. 🎉
+
+<img src="imagenes/conexion-6-joystick.jpg" class="screen-wide" width="460" alt="Pantalla del control con flechas para manejar el RobotCar">
+
+> 🎮 ¡A jugar! Si el carro no responde, revisa que el **ícono de conexión** esté en
+> **verde**. Si está en **rojo**, toca otra vez `RobotCar` para reconectar.
 
 ---
 
